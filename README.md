@@ -1,1 +1,1 @@
-Actividad 1.5 Sincronizacion de repositorios
+Cambio hecho desde mi terminal local
